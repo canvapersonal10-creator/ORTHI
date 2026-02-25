@@ -1,0 +1,113 @@
+/* Body and fonts */
+body {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  background: linear-gradient(to bottom right, #ffc3e6, #ff9ec4);
+  text-align: center;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.hero {
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4f91;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Envelope Section */
+.hidden { display: none; }
+
+.envelope-section {
+  padding: 80px 20px;
+  position: relative;
+}
+
+.envelope {
+  width: 200px;
+  height: 120px;
+  background: #fff;
+  margin: 0 auto;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.flap {
+  width: 100%;
+  height: 60px;
+  background: #fff;
+  position: absolute;
+  top: -30px;
+  left: 0;
+  transform-origin: top center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+}
+
+.letter {
+  position: absolute;
+  top: 120px;
+  width: 180px;
+  left: 10px;
+  background: #fff;
+  color: #ff4f91;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: 'Cormorant Garamond', serif;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 1s ease;
+}
+
+/* Final Section */
+.final {
+  padding: 100px 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* Balloons */
+.balloons::before,
+.balloons::after {
+  content: "🎈 🎈 🎈 🎈";
+  position: fixed;
+  width: 100%;
+  animation: float 15s linear infinite;
+  font-size: 30px;
+  opacity: 0.5;
+}
+
+.balloons::after {
+  top: 50%;
+  animation-duration: 20s;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(0deg); }
+  100% { transform: translateY(-100vh) rotate(360deg); }
+}
